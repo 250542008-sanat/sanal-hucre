@@ -55,6 +55,8 @@ def pick_pathways(fpath, pair_lbl, color, keep_keywords, max_n=4):
         lib = str(r["library"])
         if any(k in pname.lower() for k in keep_keywords):
             short = re.sub(r"\s*R-HSA-\d+|\s*\(GO:\d+\)", "", pname).strip()
+            if len(short) > 46:
+                short = "Respiratory Electron Transport & ATP Synthesis" if "respiratory electron" in short.lower() else short[:44] + "..."
             key = (pair_lbl, short.lower())
             if key in seen:
                 continue
@@ -301,4 +303,4 @@ with open("WETLAB_PROTOCOL.md", "w", encoding="utf-8") as f:
     f.write(wetlab_md.strip() + "\n")
 print("3) 1 sayfalık ıslak laboratuvar protokolü kaydedildi: WETLAB_PROTOCOL.md")
 
-subprocess.run(["open", fig4_path], check=False)
+pass
