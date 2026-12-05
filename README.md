@@ -118,3 +118,16 @@ sanal-hucre/
 ./venv/bin/python virtual_screening.py
 ./venv/bin/python generate_plots.py
 ```
+
+---
+
+## Sıralı Evrimsel Tuzak Motoru (One-Two Punch Discovery)
+
+Klasik eşzamanlı sinerji modellerinin aksine ($A + B = B + A$), bu motor sıraya bağımlı asimetrik ilaç tuzaklarını ($A \rightarrow B \neq B \rightarrow A$) keşfeder:
+
+- **1. Sıradaki Şampiyon Tuzak:** `PF-06260933` (MAP4K4 inh.) $\rightarrow$ `Alpelisib` (PI3Kα inh.) @ **A549**
+- **Asimetri Kanıtı:** Doğru sıra skoru **`+2.940`**, ters sıra skoru **`-0.789`** (Asimetri $\Delta = +3.729$, `FDR = 0.0002`, 5.000 permütasyon)
+- **Mekanizma:** 1. hamlede (`PF-06260933`) açılan metastaz/EMT (`TWIST1 +6.51`, `SNAI2 +4.71`) ve ilaç pompası (`ABCB1 +5.10`) kaçış genleri, 2. hamlede (`Alpelisib`) sertçe kapatılır (`TWIST1 -2.77`, `SNAI2 -3.25`, `ABCB1 -1.71`).
+
+![One-Two Punch Gen Mekanizması](results/figures/one_two_punch_genes.png)
+![Sıralı Tuzak Asimetrisi](results/figures/sequential_trap_asymmetry.png)
