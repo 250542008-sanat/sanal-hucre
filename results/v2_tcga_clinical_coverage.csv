@@ -1,0 +1,7 @@
+study_id,cohort,label,n_sequenced,kras_n,kras_pct,braf_v600e_n,braf_v600e_pct,dual_n,dual_pct,total_biomarker_n,total_biomarker_pct,wt_n,wt_pct
+paad_tcga_pan_can_atlas_2018,TCGA-PAAD (Pancreatic),"TCGA-PAAD
+(Pancreatic)",179,117,65.36312849162012,0,0.0,0,0.0,117,65.36312849162012,62,34.63687150837989
+coadread_tcga_pan_can_atlas_2018,TCGA-COADREAD (Colorectal),"TCGA-COADREAD
+(Colorectal)",534,216,40.449438202247194,46,8.614232209737828,2,0.37453183520599254,264,49.438202247191015,270,50.561797752808985
+luad_tcga_pan_can_atlas_2018,TCGA-LUAD (Lung Adeno),"TCGA-LUAD
+(Lung Adeno)",566,168,29.681978798586574,9,1.5901060070671378,0,0.0,177,31.27208480565371,389,68.7279151943463

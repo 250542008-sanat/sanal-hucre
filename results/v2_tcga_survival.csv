@@ -1,0 +1,5 @@
+study,signature,n_patients,high_median_mo,low_median_mo,logrank_p
+TCGA-PAAD (Pancreatic Cancer),OXPHOS/GPX4 Escape (LY-2584702→PH-797804),176,15.3,15.3,0.7749650561748194
+TCGA-PAAD (Pancreatic Cancer),OPTN/JAK1/STAT5B Escape (AZD-8055→Abemaciclib),176,14.7,15.9,0.4317007625213586
+TCGA-LUAD (Lung Adenocarcinoma),OXPHOS/GPX4 Escape (LY-2584702→PH-797804),497,22.5,20.2,0.38111473962268516
+TCGA-LUAD (Lung Adenocarcinoma),OPTN/JAK1/STAT5B Escape (AZD-8055→Abemaciclib),497,21.6,21.4,0.2831400966562758
