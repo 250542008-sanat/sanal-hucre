@@ -1,5 +1,5 @@
 # SeqTrap v3.0 (`sanal-hucre`) — Multi-Modal Virtual Cell & Asymmetric Sequential Drug Trap Platform
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24873501.svg)](https://doi.org/10.5281/zenodo.24873501)
+[[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24873501-blue)](https://doi.org/10.5281/zenodo.24873501)](https://doi.org/10.5281/zenodo.24873501)
 
 [![Tahoe-100M](https://img.shields.io/badge/Tahoe--100M-12%2F12%20%26%2012%2F13%20Replicated-16a34a)](#)
 [![DepMap](https://img.shields.io/badge/DepMap-1178%20CRISPR%20%2B%20567%20PRISM-2563eb)](#)
